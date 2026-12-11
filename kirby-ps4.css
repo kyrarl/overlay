@@ -1,76 +1,27 @@
-/* Kirby-inspired pink styling for Gamepad Viewer's built-in PS4 / DualShock 4 skin.
-   This intentionally keeps the original DS4 controller artwork and element layout. */
+/* Monochrome moon-and-cloud PS4 design based on the supplied reference.
+   Built over Gamepad Viewer's native DualShock 4 layout so inputs remain live. */
 .controller.ds4 {
-  width: 806px !important;
-  height: 598px !important;
-  filter: sepia(.16) saturate(1.35) hue-rotate(290deg);
+ width:806px !important;
+ height:598px !important;
+ background:url("https://raw.githubusercontent.com/kyrarl/overlay/main/moon-cloud-controller.svg") center/100% 100% no-repeat !important;
 }
-.ds4 .trigger, .ds4 .bumper {
-  border-radius: 16px;
-  background: linear-gradient(180deg,#fff0fa,#f28bc4 70%,#c64d91);
-  border: 2px solid #fff0fa;
-  box-shadow: 0 3px 7px #8f3b6c66;
-  opacity: .82;
-}
-.ds4 .trigger.pressed, .ds4 .bumper.pressed {
-  opacity: 1;
-  filter: brightness(1.16);
-  box-shadow: 0 0 0 4px #fff4a8,0 0 18px #fff;
-}
+.ds4.disconnected { background:url("https://raw.githubusercontent.com/kyrarl/overlay/main/moon-cloud-controller.svg") center/100% 100% no-repeat !important; }
+.ds4.disconnected div { display:none; }
 .ds4 .touchpad {
-  border-radius: 18px;
-  background: linear-gradient(145deg,#ffe8f6,#f9a9d5);
-  border: 4px solid #fff4fb;
-  box-shadow: inset 0 2px 8px #a7447a55,0 2px 8px #a7447a44;
+ background:transparent !important;
+ border:0 !important;
+ box-shadow:none !important;
 }
-.ds4 .touchpad.pressed { background: #fff0a8; }
-.ds4 .meta {
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%,#fff,#ffd4eb 55%,#db72ad);
-  border: 2px solid #fff;
-}
-.ds4 .meta.pressed { background: #fff0a8; }
-.ds4 .button {
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 25%,#fff7fc,#f8a9d3 65%,#d95c9e) !important;
-  border: 3px solid #fff2fa;
-  box-shadow: 0 4px 7px #87385f77;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-.ds4 .button:after {
-  font: bold 30px/1 Arial,sans-serif;
-  color:#8e3b6b;
-  text-shadow:0 1px #fff;
-}
-.ds4 .button.a:after { content:"×"; }
-.ds4 .button.b:after { content:"○"; }
-.ds4 .button.x:after { content:"□"; }
-.ds4 .button.y:after { content:"△"; }
-.ds4 .button.pressed {
-  background: radial-gradient(circle,#fff7b4,#ffc5e3 65%,#e46eaa) !important;
-  box-shadow:0 0 0 4px #fff3a5,0 0 18px #fff;
-}
-.ds4 .face {
-  background: linear-gradient(145deg,#fff0fa,#e879b5) !important;
-  border:2px solid #fff1fa;
-  border-radius:9px;
-  box-shadow:0 2px 5px #87385f66;
-}
-.ds4 .face.pressed { background:#fff0a8 !important; }
-.ds4 .stick {
-  border-radius:50%;
-  background: radial-gradient(circle at 35% 25%,#fff,#e98cbd 60%,#9e4778) !important;
-  border:4px solid #fff1fa;
-  box-shadow:0 3px 7px #87385f88;
-}
-.ds4 .stick.pressed {
-  filter:brightness(1.18);
-  box-shadow:0 0 0 4px #fff2a8,0 0 15px #fff;
-}
-.ds4 .back, .ds4 .start {
-  border-radius:8px;
-  background:linear-gradient(90deg,#ffe8f6,#d968a8) !important;
-  border:2px solid #fff;
-}
+.ds4 .touchpad.pressed { background:rgba(255,255,255,.12) !important; }
+.ds4 .trigger { background:linear-gradient(#555,#171717) !important; border:1px solid #777; border-radius:12px; opacity:.9; }
+.ds4 .bumper { background:linear-gradient(#777,#222) !important; border:1px solid #888; border-radius:8px; opacity:.95; }
+.ds4 .trigger.pressed,.ds4 .bumper.pressed { background:#eee !important; box-shadow:0 0 0 3px #fff; opacity:1; }
+.ds4 .button { background:radial-gradient(circle at 35% 28%,#fff,#bbb 65%,#555) !important; border:2px solid #111; border-radius:50%; box-shadow:0 2px 5px #0009; }
+.ds4 .button.pressed { background:#fff !important; box-shadow:0 0 0 4px #aaa,0 0 12px #fff; }
+.ds4 .button:after { color:#252525; text-shadow:0 1px #fff; font-weight:bold; }
+.ds4 .stick { background:radial-gradient(circle at 35% 25%,#aaa,#333 65%,#111) !important; border:3px solid #222; border-radius:50%; box-shadow:0 3px 6px #000a; }
+.ds4 .stick.pressed { background:#ddd !important; box-shadow:0 0 0 4px #aaa; }
+.ds4 .face { background:linear-gradient(145deg,#999,#333) !important; border:1px solid #111; border-radius:8px; }
+.ds4 .face.pressed { background:#eee !important; }
+.ds4 .meta.pressed { background:#eee !important; }
+.ds4 .back,.ds4 .start { background:linear-gradient(#777,#222) !important; border:1px solid #111; border-radius:6px; }
