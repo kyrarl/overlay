@@ -1,0 +1,29 @@
+/* Kirby-inspired PS4 DualShock 4 skin for Gamepad Viewer
+   Select the PS4 / DualShock 4 skin, then load this file as Edit CSS.
+*/
+.controller.ds4 {
+  width: 806px !important;
+  height: 598px !important;
+  background: url("kirby-controller.svg") center / 100% 100% no-repeat !important;
+}
+.ds4.disconnected { background: url("kirby-controller.svg") center / 100% 100% no-repeat !important; }
+.ds4.disconnected div { display: none; }
+.ds4 .triggers { top: 0; }
+.ds4 .trigger, .ds4 .bumper { border-radius: 16px; background: linear-gradient(180deg,#fff0fa,#f28bc4 70%,#c64d91); border: 2px solid #fff0fa; box-shadow: 0 3px 7px #8f3b6c66; opacity: .72; }
+.ds4 .trigger.pressed, .ds4 .bumper.pressed { opacity: 1; filter: brightness(1.16); box-shadow: 0 0 0 4px #fff4a8,0 0 18px #fff; }
+.ds4 .touchpad { border-radius: 18px; background: linear-gradient(145deg,#ffe8f6,#f9a9d5); border: 4px solid #fff4fb; box-shadow: inset 0 2px 8px #a7447a55,0 2px 8px #a7447a44; }
+.ds4 .touchpad.pressed { background: #fff0a8; }
+.ds4 .meta { border-radius: 50%; background: radial-gradient(circle at 35% 30%,#fff,#ffd4eb 55%,#db72ad); border: 2px solid #fff; }
+.ds4 .meta.pressed { background: #fff0a8; }
+.ds4 .button { border-radius: 50%; background: radial-gradient(circle at 35% 25%,#fff7fc,#f8a9d3 65%,#d95c9e) !important; border: 3px solid #fff2fa; box-shadow: 0 4px 7px #87385f77; display:flex; align-items:center; justify-content:center; }
+.ds4 .button:after { font: bold 30px/1 Arial,sans-serif; color:#8e3b6b; text-shadow:0 1px #fff; }
+.ds4 .button.a:after { content:"×"; }
+.ds4 .button.b:after { content:"○"; }
+.ds4 .button.x:after { content:"□"; }
+.ds4 .button.y:after { content:"△"; }
+.ds4 .button.pressed { background: radial-gradient(circle,#fff7b4,#ffc5e3 65%,#e46eaa) !important; box-shadow:0 0 0 4px #fff3a5,0 0 18px #fff; }
+.ds4 .face { background: linear-gradient(145deg,#fff0fa,#e879b5) !important; border:2px solid #fff1fa; border-radius:9px; box-shadow:0 2px 5px #87385f66; }
+.ds4 .face.pressed { background:#fff0a8 !important; }
+.ds4 .stick { border-radius:50%; background: radial-gradient(circle at 35% 25%,#fff,#e98cbd 60%,#9e4778) !important; border:4px solid #fff1fa; box-shadow:0 3px 7px #87385f88; }
+.ds4 .stick.pressed { filter:brightness(1.18); box-shadow:0 0 0 4px #fff2a8,0 0 15px #fff; }
+.ds4 .back, .ds4 .start { border-radius:8px; background:linear-gradient(90deg,#ffe8f6,#d968a8) !important; border:2px solid #fff; }
