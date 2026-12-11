@@ -4,7 +4,7 @@
 .controller.ds4 {
   width: 806px !important;
   height: 598px !important;
-  background: url("kirby-controller.svg") center / 100% 100% no-repeat !important;
+  background: url("https://raw.githubusercontent.com/kyrarl/overlay/main/kirby-controller.svg") center / 100% 100% no-repeat !important;
 }
 .ds4.disconnected { background: url("kirby-controller.svg") center / 100% 100% no-repeat !important; }
 .ds4.disconnected div { display: none; }
